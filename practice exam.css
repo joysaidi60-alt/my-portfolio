@@ -1,0 +1,52 @@
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border-style: solid;
+    border-color: red;
+}
+body{
+    text-align: center;
+    background-color: bisque;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+
+ul{
+    list-style: none;
+
+}
+.batani{
+    
+    background-color: blueviolet;
+    border-radius: 10px;
+    border-color: pink;
+    width: 100px;
+    height: 30px;
+}
+.linki{
+    text-decoration: none;
+    color: aliceblue;
+}
+.polemba{
+    background-color: azure;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px blue;
+    border: solid red;
+    font-size: medium;
+}
+.btn{
+    width: 100px;
+    height: 30px;
+    border-color: red;
+    border-radius: 10px;
+    background-color: blue;
+}
+.navg{
+   
+    background-color: brown;}
+    nav ul li a{
+        text-decoration: none;
+        color: aliceblue;
+        align-items: end;
+    }
